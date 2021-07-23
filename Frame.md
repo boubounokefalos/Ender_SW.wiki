@@ -9,3 +9,7 @@
 
 ![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/Y_extrusion_before.png)
 ![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/Y_extrusion_after.png)
+
+- A pair of extrusion extensions where vital, in order to achieve good aesthetics and easier ability to fit the enclosure. Assemble as suggested here:
+
+![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/extension_assembly.png)
