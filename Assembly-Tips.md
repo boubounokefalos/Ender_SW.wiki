@@ -8,3 +8,8 @@
 
 ![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/bottom_panel_bracket_1.png)
 ![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/bottom_panel_bracket_2.png)
+
+- To stay close to the way the panels attach to each other in the original Switchwire, 2 (two) new sticky brackets were made for the bottom front panel. However, (in order to achieve modularity and being able to, easily, take off the enclosure for maintenance purposes) these brackets have the ability to split with screws.
+
+![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/front_brackets_1.png)
+![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/front_brackets_2.png)
