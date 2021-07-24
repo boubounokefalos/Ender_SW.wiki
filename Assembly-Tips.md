@@ -1,5 +1,11 @@
 # Below you will find some tips regarding unique parts that don't exist in the Original Switchwire Assembly:
 
+
+- Y front idler is a reworked version of Triano's front idler. It is using a single screw to pull the idler assembly back and tighten the belt.
+
+![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/front_idler.png)
+***
+
 - Y motor mount needs 2 (two) M3 heated inserts, in order to mount rigidly with the rear mid grill. In case you are an Ender 3 V2 user, you also need the [y_motor_mount_bracket_enderV2.stl](https://github.com/boubounokefalos/Ender_SW/blob/main/STL/Gantry/Y_Axis/y_motor_mount_bracket_enderV2.stl) which snaps in the Y motor mount and adds 10mm of length. This is needed since Ender 3 V2's Y extrusion is 10mm shorter than the one found on Ender 3 Pro.
 
 ![](https://raw.githubusercontent.com/boubounokefalos/Ender_SW_WIKI/main/Y_motor_assembly.png)
